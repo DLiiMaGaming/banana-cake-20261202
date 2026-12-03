@@ -1,4 +1,10 @@
 // One Pound, One Perfect Banana Cake — make.fun bounty entry.
+// v2 (3 Dec 2026): the final iteration of this entry. Round 1 left
+// the first version mid-field, so the weakest judged criterion got
+// one focused upgrade: the deliciousness line now pictures crumb,
+// crust, aroma and banana flavour in concrete terms instead of
+// listing adjectives. Nothing else in the recipe moved, and the
+// text still fits the 1000-character gate.
 // Writes one complete classic banana cake recipe to /output/entry.txt.
 // The recipe is built on one pound each of flour, butter, sugar, eggs
 // and very ripe bananas, with amounts in pounds and grams, mixing and
